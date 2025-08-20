@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Checkout</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+ 
+   <nav>
+  <div class="nav-left" id="Checkout">
+    <h1>Checkout</h1></div>
+      <div class="nav-right">
+      <a href="userprofile.html" style="text-decoration: none; color: inherit;">
+    
+      <div class="user">
+        <div class="user-icon"></div>
+        <span>User</span>
+      </div>
+    </div></a>
+</nav>
+
+ <form action="Confirmation.html" method="get">
+  <div class="container">
+    <div class="user-info">
+      <h2>User Information</h2>
+      <input type="text" placeholder="NAME" name="name" required>
+      <input type="number" placeholder="PHONE" required minlength="8"/>
+      <input type="text" placeholder="Address" required/>
+      <input type="text" placeholder="p.o.box" required/>
+      <input type="text" placeholder="street" required/>
+    </div>
+  
+  
+    
+    <div class="payment-method">
+      <label for="payment" >Payment Method</label>
+      <select id="payment" required>
+        <option value="">-- Select Payment --</option>
+        <option value="card">Commercial bank of ethiopia</option>
+        <option value="paypal">Abyssinia</option>
+        <option value="cash">Cash on Delivery</option>
+      </select>
+    </div>
+  </div>
+ <div class="buttons">
+    <button type="submit" class="confirm">Confirm</button></form>
+     <form action="Shoppingcart.html" method="get">
+    <button class="back"id="user-buttons">Back</button></form>
+  
+      </div>
+  <footer class="footer">
+    <div class="left">
+      <p>Let's stay in touch! Sign up to Hamus Gebeya<br/>and get the best deals!</p>
+       <div class="nav-left">
+      <div class="logo" ><img src="assets/Hamus gebeya.png" width="48px"></div></div>
+    </div>
+    <div class="right">
+      <div>
+        <h4>Help</h4>
+        <a href="About.html">Customer service</a>
+        <a href="About.html">Contact us</a>
+      </div></div>
+      <div>
+        <h4>Other</h4>
+        <a href="About.html">Privacy Policy</a>
+        <a href="About.html">Subscriptions</a>
+      </div>
+    </div>
+  </footer>
+
+
+</body>
+</html>
